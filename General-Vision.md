@@ -1,0 +1,7 @@
+The following is a general vision for how the ARA cvmfs space would be used by developers and end users. It can be visualized using the flow chart below:
+
+![Workflow Vision](workflow_vision.jpg)
+
+The expected workflow then goes something like this:
+
+Developers will interact with AraSim and AraRoot via GitHub for any code changes, and some subset of the developers along with IceCube IT folks will maintain a repository containing build scripts which download, install, and compile all of the ARA software plus dependencies. The latest version of this will be continuously available in some “trunk” space on cvmfs for the developers and users who need the bleeding-edge features. Then occasionally, when the collaboration decides the software is in a stable state or when an analysis is completed, the “trunk” version of the software stack will be frozen into a specific version. From that point on, that version including set versions of all the dependencies, will be available for users looking to reproduce results. The latest released version would probably also be a good set for most users to use by default. Each version (including trunk) would have some setup script that can be run to set all the library paths and ensure that version’s software is being pointed to.
