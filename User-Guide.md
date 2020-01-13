@@ -43,7 +43,7 @@ Due to a bug in the setup scripts, for now you need to use the following one-lin
 
 ---
 
-After running the setup script your `PATH` should point to the proper executables andlibrary paths should be set to find the appropriate ARA software libraries and the libraries of any dependencies.
+After running the setup script your `PATH` should point to the proper executables and library paths should be set to find the appropriate ARA software libraries and the libraries of any dependencies.
 
 
 # Testing
