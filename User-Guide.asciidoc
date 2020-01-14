@@ -3,7 +3,7 @@ toc::[]
 
 # Finding CVMFS
 
-If using the Wisconsin computing cluster, or another computing cluster which mounts CVMFS then the ARA software should be located at `/cvmfs/ara.opensciencegrid.org`. Note that if you are the first to access this directory it may not appear in an `ls /cvmfs` until the directory is auto-mounted. Trying `cd /cvmfs/ara.opensciencegrid.org` should force the directory to appear.
+If using the Wisconsin computing cluster, or another computing cluster which mounts CVMFS, then the ARA software should be located at `/cvmfs/ara.opensciencegrid.org`. Note that if you are the first to access this directory it may not appear in an `ls /cvmfs` until the directory is auto-mounted. Trying `cd /cvmfs/ara.opensciencegrid.org` should force the directory to appear.
 
 
 # Directory Structure
