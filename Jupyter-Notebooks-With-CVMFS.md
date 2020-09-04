@@ -23,7 +23,7 @@ export JUPYTER_PATH=$HOME/.local/share/jupyter
 
 ### Automating the process
 
-Since you'll have to set these environment variables every time, and you have to do it _after_ rather than before you run `setup.sh` it probably makes sense to do one of two things: add the setup script and the environment variable setting to your `.bash\_profile` or add a function to your `.bash\_profile` that does it when you're ready. Generally I think the recommended option for things like this would be the second, so I have something like this in my `.bash_profile`:
+Since you'll have to set these environment variables every time, and you have to do it **after** rather than before you run `setup.sh` it probably makes sense to do one of two things: add the setup script and the environment variable setting to your `.bash_profile` or add a function to your `.bash_profile` that does it when you're ready. Generally I think the recommended option for things like this would be the second, so I have something like this in my `.bash_profile`:
 
 ```
 cvmfs () {
